@@ -14,7 +14,7 @@
 ## 🌷 À propos de moi
 
 - 🎓 Étudiante à **42 Mulhouse**
-- 🌱 En ce moment, j'apprends : **Python**
+- 🌱 En ce moment, j'apprends : **Python**, **Rust**
 
 ---
 
